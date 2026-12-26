@@ -1829,6 +1829,11 @@
       "timestamp": "2026-12-26T01:53:16.144221+00:00",
       "is_online": true,
       "latency_ms": 17.61
+    },
+    {
+      "timestamp": "2026-12-26T07:54:30.760810+00:00",
+      "is_online": true,
+      "latency_ms": 10.37
     }
   ],
   "google.com:80": [
@@ -3661,6 +3666,11 @@
       "timestamp": "2026-12-26T01:53:16.144221+00:00",
       "is_online": true,
       "latency_ms": 30.56
+    },
+    {
+      "timestamp": "2026-12-26T07:54:30.760810+00:00",
+      "is_online": true,
+      "latency_ms": 8.12
     }
   ]
 }
